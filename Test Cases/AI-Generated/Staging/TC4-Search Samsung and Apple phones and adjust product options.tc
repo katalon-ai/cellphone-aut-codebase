@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Filter and sort Samsung and Apple phone listings, then change product options and adjust quantity.</description>
+   <name>TC4-Search Samsung and Apple phones and adjust product options</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>7dcceea7-c81b-4b7b-9f93-aaa402f13ba4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2776725e-9bad-4add-8d0d-2b43e68a4274</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a29ed442-5eb9-4b52-99ef-1b36d42c2545</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>70ea969a-56dc-455f-b97a-09a816f69282</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>064ff733-0a36-4101-aa84-fe791898b006</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>89b8c85b-910a-47a5-9175-f1cf5c44b62a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>50fc21e5-9648-4888-b466-2775d7db9c87</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1c95ca48-9fb7-4171-b194-d9f539ab9135</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cb8ef92f-f792-4679-a0e9-a510535e4d5a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>db4de241-1c36-40a4-8294-e36c8e3117a4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ce8d3a54-6d9d-4a70-8f35-d3f880571618</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>87c7c90a-4138-4870-a7b1-aa8d12c7299f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>85574369-a749-41ed-bb72-5c0f37316a1e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cfc28c91-e738-4638-beeb-a32c26427ae9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b4a50f20-580b-4d60-bc6b-0334124b96f0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b4b0d3fa-b220-4398-a76a-73d8ed3f78f6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>35810b07-2c7c-452d-983d-409f31499fa2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e15404fb-ce7b-4aab-a672-23e795ca278c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fc9012f6-bdeb-4e13-aafb-bc83f9bde3b0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1facc9d4-ff53-4cbb-8311-ae8fcf3cbcfc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a21efd0e-200b-4573-9b39-c5eb4b7c9408</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d7ebc083-5f0a-45e0-87fc-b64aaa6dcd85</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 9: Click on button quantityAdjustment (increase) - (Dynamic locator variable)</description>
+      <id>a29ed442-5eb9-4b52-99ef-1b36d42c2545</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 10: Click on button quantityAdjustment (decrease) -> Navigate to page '/category/phone-apple' - (Dynamic locator variable)</description>
+      <id>70ea969a-56dc-455f-b97a-09a816f69282</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 18: Click on button quantityAdjustment (increase) - (Dynamic locator variable)</description>
+      <id>064ff733-0a36-4101-aa84-fe791898b006</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_ButtonTitle_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 19: Click on button quantityAdjustment (decrease) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>89b8c85b-910a-47a5-9175-f1cf5c44b62a</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_ButtonTitle_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 9: Click on button quantityAdjustment (increase) - (Dynamic locator variable)</description>
+      <id>50fc21e5-9648-4888-b466-2775d7db9c87</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 10: Click on button quantityAdjustment (decrease) -> Navigate to page '/category/phone-apple' - (Dynamic locator variable)</description>
+      <id>1c95ca48-9fb7-4171-b194-d9f539ab9135</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 18: Click on button quantityAdjustment (increase) - (Dynamic locator variable)</description>
+      <id>cb8ef92f-f792-4679-a0e9-a510535e4d5a</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 19: Click on button quantityAdjustment (decrease) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>db4de241-1c36-40a4-8294-e36c8e3117a4</id>
+      <masked>false</masked>
+      <name>button_quantityAdjustment_css_value_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description>Step 2: Enter input value in input priceFrom - (Input data variable)</description>
+      <id>ce8d3a54-6d9d-4a70-8f35-d3f880571618</id>
+      <masked>false</masked>
+      <name>input_priceFrom</name>
+   </variable>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description>Step 11: Enter input value in input priceFrom - (Input data variable)</description>
+      <id>87c7c90a-4138-4870-a7b1-aa8d12c7299f</id>
+      <masked>false</masked>
+      <name>input_priceFrom_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'1600'</defaultValue>
+      <description>Step 3: Enter input value in input priceTo - (Input data variable)</description>
+      <id>85574369-a749-41ed-bb72-5c0f37316a1e</id>
+      <masked>false</masked>
+      <name>input_priceTo</name>
+   </variable>
+   <variable>
+      <defaultValue>'1600'</defaultValue>
+      <description>Step 12: Enter input value in input priceTo - (Input data variable)</description>
+      <id>cfc28c91-e738-4638-beeb-a32c26427ae9</id>
+      <masked>false</masked>
+      <name>input_priceTo_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'1TB'</defaultValue>
+      <description>Step 7: Click on label storageAndColorOption (storageOneTb) - (Dynamic locator variable)</description>
+      <id>b4a50f20-580b-4d60-bc6b-0334124b96f0</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Cream'</defaultValue>
+      <description>Step 8: Click on label storageAndColorOption (cream) - (Dynamic locator variable)</description>
+      <id>b4b0d3fa-b220-4398-a76a-73d8ed3f78f6</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Teal'</defaultValue>
+      <description>Step 16: Click on label storageAndColorOption (teal) - (Dynamic locator variable)</description>
+      <id>35810b07-2c7c-452d-983d-409f31499fa2</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_LabelInternalText_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'256 GB'</defaultValue>
+      <description>Step 17: Click on label storageAndColorOption (storageTwoHundredFiftySixGb) - (Dynamic locator variable)</description>
+      <id>e15404fb-ce7b-4aab-a672-23e795ca278c</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_LabelInternalText_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52194-case-716&quot;]'</defaultValue>
+      <description>Step 7: Click on label storageAndColorOption (storageOneTb) - (Dynamic locator variable)</description>
+      <id>fc9012f6-bdeb-4e13-aafb-bc83f9bde3b0</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52195-case-720&quot;]'</defaultValue>
+      <description>Step 8: Click on label storageAndColorOption (cream) - (Dynamic locator variable)</description>
+      <id>1facc9d4-ff53-4cbb-8311-ae8fcf3cbcfc</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52208-case-757&quot;]'</defaultValue>
+      <description>Step 16: Click on label storageAndColorOption (teal) - (Dynamic locator variable)</description>
+      <id>a21efd0e-200b-4573-9b39-c5eb4b7c9408</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52209-case-762&quot;]'</defaultValue>
+      <description>Step 17: Click on label storageAndColorOption (storageTwoHundredFiftySixGb) - (Dynamic locator variable)</description>
+      <id>d7ebc083-5f0a-45e0-87fc-b64aaa6dcd85</id>
+      <masked>false</masked>
+      <name>label_storageAndColorOption_css_value_3</name>
+   </variable>
+</TestCaseEntity>
