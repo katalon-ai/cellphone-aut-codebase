@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Browse to the iPhone 16E product, select product options, and adjust its quantity before returning home.</description>
+   <name>TC1-Browse and adjust the iPhone 16E product quantity</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>747e4f24-d633-407c-bc50-a207b89dcd83</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9d86e4f-97d0-4b71-b66f-3b10bd0bbcbb</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6ff8ec4a-650e-4102-a80f-5b6c8f4ff55f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b83efa97-221e-42e1-b005-2915ae9ae82e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7a083109-21fd-481e-a8d6-71309773d2f4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6e955b38-5dca-43c9-aa23-c23dae95b837</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>92fd8ba8-9012-47f6-9f1a-f2662b8d53dd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b47e2416-7347-4678-b04b-4bacf2c82399</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>81224efb-e48f-405b-a960-ddde29e4c674</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a78c051b-7889-4e94-b667-9da2e083b76d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 8: Click on button adjustQuantity (increase) - (Dynamic locator variable)</description>
+      <id>6ff8ec4a-650e-4102-a80f-5b6c8f4ff55f</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 9: Click on button adjustQuantity (decrease) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>b83efa97-221e-42e1-b005-2915ae9ae82e</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 8: Click on button adjustQuantity (increase) - (Dynamic locator variable)</description>
+      <id>7a083109-21fd-481e-a8d6-71309773d2f4</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 9: Click on button adjustQuantity (decrease) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>6e955b38-5dca-43c9-aa23-c23dae95b837</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'White'</defaultValue>
+      <description>Step 6: Click on label productOption (white) - (Dynamic locator variable)</description>
+      <id>92fd8ba8-9012-47f6-9f1a-f2662b8d53dd</id>
+      <masked>false</masked>
+      <name>label_productOption_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'128 GB'</defaultValue>
+      <description>Step 7: Click on label productOption (storageOneHundredTwentyEightGb) - (Dynamic locator variable)</description>
+      <id>b47e2416-7347-4678-b04b-4bacf2c82399</id>
+      <masked>false</masked>
+      <name>label_productOption_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52217-case-789&quot;]'</defaultValue>
+      <description>Step 6: Click on label productOption (white) - (Dynamic locator variable)</description>
+      <id>81224efb-e48f-405b-a960-ddde29e4c674</id>
+      <masked>false</masked>
+      <name>label_productOption_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52218-case-791&quot;]'</defaultValue>
+      <description>Step 7: Click on label productOption (storageOneHundredTwentyEightGb) - (Dynamic locator variable)</description>
+      <id>a78c051b-7889-4e94-b667-9da2e083b76d</id>
+      <masked>false</masked>
+      <name>label_productOption_css_value_1</name>
+   </variable>
+</TestCaseEntity>
