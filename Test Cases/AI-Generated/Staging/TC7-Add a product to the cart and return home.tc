@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Adjust the product quantity and add it to the cart before returning to the home page.</description>
+   <name>TC7-Add a product to the cart and return home</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>ce944d1e-f4c6-4aef-8207-5e6413255455</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ac64df5-bf22-40a4-8388-2371d06d9aa7</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>af751bd9-7fb3-4f6f-9e85-edd5f208f88a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2f2feb22-f0fd-45c7-ac1b-8f54b4107976</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9b54a985-5bbd-4ffe-ade0-c5f5dea5a9e7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cabdee3d-d753-46c8-b2fa-af0ed73159ca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>21c20445-77f4-4ced-bd14-611ecb807a23</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>94534bdd-fd97-42ed-bd4a-f2bf8f6e1a51</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>462d9e65-fd97-4efb-b00e-ec192d753372</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>77f48af2-fa86-41c2-81c5-aad622286eec</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>63b95c52-5389-4f12-a718-238a5205cb4b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>784e007c-92c9-4c25-8d6b-98f38bd48f50</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 2: Click on button adjustQuantity (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>af751bd9-7fb3-4f6f-9e85-edd5f208f88a</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 3: Click on button adjustQuantity (decreaseQuantity2) - (Dynamic locator variable)</description>
+      <id>2f2feb22-f0fd-45c7-ac1b-8f54b4107976</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 4: Click on button adjustQuantity (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>9b54a985-5bbd-4ffe-ade0-c5f5dea5a9e7</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buy'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>cabdee3d-d753-46c8-b2fa-af0ed73159ca</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_ButtonTitle_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 2: Click on button adjustQuantity (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>21c20445-77f4-4ced-bd14-611ecb807a23</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 3: Click on button adjustQuantity (decreaseQuantity2) - (Dynamic locator variable)</description>
+      <id>94534bdd-fd97-42ed-bd4a-f2bf8f6e1a51</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 4: Click on button adjustQuantity (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>462d9e65-fd97-4efb-b00e-ec192d753372</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;btn\\ btn-action\\ btn-anim\\ btn-lg&quot;]'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>77f48af2-fa86-41c2-81c5-aad622286eec</id>
+      <masked>false</masked>
+      <name>button_adjustQuantity_css_value_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'115'</defaultValue>
+      <description>Step 1: Navigate to https://cellphoneshop-truetest-auto-staging.netlify.app/product/apple-airpods-pro-2 with params (category) - (Dynamic URL variable)</description>
+      <id>63b95c52-5389-4f12-a718-238a5205cb4b</id>
+      <masked>false</masked>
+      <name>product_category</name>
+   </variable>
+   <variable>
+      <defaultValue>'apple-airpods-pro-2'</defaultValue>
+      <description>Step 1: Navigate to https://cellphoneshop-truetest-auto-staging.netlify.app/product/apple-airpods-pro-2 with params (category) - (Dynamic URL variable)</description>
+      <id>784e007c-92c9-4c25-8d6b-98f38bd48f50</id>
+      <masked>false</masked>
+      <name>product_id</name>
+   </variable>
+</TestCaseEntity>
