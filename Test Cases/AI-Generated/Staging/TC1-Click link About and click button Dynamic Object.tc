@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Recorded actions: click link About; click button Dynamic Object</description>
+   <name>TC1-Click link About and click button Dynamic Object</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>747e4f24-d633-407c-bc50-a207b89dcd83</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>690c5ea1-43dd-4b1c-87f4-d027c382e588</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2767708f-d719-4dc5-946f-32f0a15e9e3b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>810797ca-591b-4a19-a30f-903e7174a516</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>050e2899-cf34-4feb-aa93-611a7f2b62f1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>33c46953-6834-4993-a288-dbfa2623a155</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c9b4abbb-02d7-4a76-8d8a-d4b8d425ae58</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>727b38d2-1306-45af-bf24-8373b6e02678</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9736d318-f9cf-4ca4-aaa8-f60b6c82fb98</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>90488c71-e60f-45dc-972a-1b4992127334</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 8: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>2767708f-d719-4dc5-946f-32f0a15e9e3b</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 9: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>810797ca-591b-4a19-a30f-903e7174a516</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 8: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>050e2899-cf34-4feb-aa93-611a7f2b62f1</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 9: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>33c46953-6834-4993-a288-dbfa2623a155</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'White'</defaultValue>
+      <description>Step 6: Click on label dynamicObject (white) - (Dynamic locator variable)</description>
+      <id>c9b4abbb-02d7-4a76-8d8a-d4b8d425ae58</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'256 GB'</defaultValue>
+      <description>Step 7: Click on label dynamicObject (256Gb) - (Dynamic locator variable)</description>
+      <id>727b38d2-1306-45af-bf24-8373b6e02678</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52217-case-789&quot;]'</defaultValue>
+      <description>Step 6: Click on label dynamicObject (white) - (Dynamic locator variable)</description>
+      <id>9736d318-f9cf-4ca4-aaa8-f60b6c82fb98</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52218-case-792&quot;]'</defaultValue>
+      <description>Step 7: Click on label dynamicObject (256Gb) - (Dynamic locator variable)</description>
+      <id>90488c71-e60f-45dc-972a-1b4992127334</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_1</name>
+   </variable>
+</TestCaseEntity>
