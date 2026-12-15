@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Recorded actions: click label Dynamic Object; Recorded actions click button Proceed To Checkout click button Complete Order</description>
+   <name>TC6-Click label Dynamic Object and Recorded actions click button Proceed To Checkout click</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>b963c771-7168-4026-ae1d-fcffe162caae</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c20f80ab-2017-4798-9803-2ca3a2c5069f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>10a348f6-7f76-4208-84fc-9bd301b18f61</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>07cbf631-26c6-4607-b3eb-d517e15fee71</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ea1ed76d-e51b-4567-b97e-88429b694346</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6bd1013f-39b3-4926-be78-84642d726b24</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>058b987a-060e-406d-bcc3-738005a045ed</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>962d9474-05c3-4049-8bd4-b3ca3fbc6c79</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fb94d330-a641-45c1-a8db-c4f37ab40c88</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1502b47f-d50f-4c8c-b084-8374ec95e678</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3ce59f6c-e013-4d7d-96d1-55ef3dc42d7c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e08a844b-0170-4445-b412-ce83818b3253</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f334559b-ce4c-4373-8ac9-574709fe2d2b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f780fe5b-c80e-4bfb-9ba4-0dba6a739b0a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>67fa9909-05f0-4e92-9a46-11ddc169102c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b281a7c6-4df8-46d6-8617-f061c76a520e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3cf56e08-555e-4643-80c0-6c624ef674c7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a59f3a36-8f43-496c-8b29-91fdf0bcc9cd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f7bde7e0-2511-4135-b8cb-665c43e87b51</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0816fd0f-827a-430e-8732-53bca647a833</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2e6ef369-e77e-4f4c-b787-f332c1838e12</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b21bed97-1d3c-4ef9-93e9-0e671b051935</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>59c24659-f1ac-4653-9b4b-24909c48e4b5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>10a348f6-7f76-4208-84fc-9bd301b18f61</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buy'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '/cart' - (Dynamic locator variable)</description>
+      <id>07cbf631-26c6-4607-b3eb-d517e15fee71</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 6: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>ea1ed76d-e51b-4567-b97e-88429b694346</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 7: Click on button dynamicObject (decreaseQuantity) - (Dynamic locator variable)</description>
+      <id>6bd1013f-39b3-4926-be78-84642d726b24</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>058b987a-060e-406d-bcc3-738005a045ed</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;btn\\ btn-action\\ btn-anim\\ btn-lg&quot;]'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '/cart' - (Dynamic locator variable)</description>
+      <id>962d9474-05c3-4049-8bd4-b3ca3fbc6c79</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'button:nth-of-type(2)'</defaultValue>
+      <description>Step 6: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>fb94d330-a641-45c1-a8db-c4f37ab40c88</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'.input-group > button:nth-of-type(1)'</defaultValue>
+      <description>Step 7: Click on button dynamicObject (decreaseQuantity) - (Dynamic locator variable)</description>
+      <id>1502b47f-d50f-4c8c-b084-8374ec95e678</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'1 Smoke Test Way'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>3ce59f6c-e013-4d7d-96d1-55ef3dc42d7c</id>
+      <masked>false</masked>
+      <name>input_addressLineOne</name>
+   </variable>
+   <variable>
+      <defaultValue>'Cupertino'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>e08a844b-0170-4445-b412-ce83818b3253</id>
+      <masked>false</masked>
+      <name>input_city</name>
+   </variable>
+   <variable>
+      <defaultValue>'qa@test.com'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>f334559b-ce4c-4373-8ac9-574709fe2d2b</id>
+      <masked>false</masked>
+      <name>input_email</name>
+   </variable>
+   <variable>
+      <defaultValue>'SmokeTest'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>f780fe5b-c80e-4bfb-9ba4-0dba6a739b0a</id>
+      <masked>false</masked>
+      <name>input_firstName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Traffic'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>67fa9909-05f0-4e92-9a46-11ddc169102c</id>
+      <masked>false</masked>
+      <name>input_lastName</name>
+   </variable>
+   <variable>
+      <defaultValue>'18005550123'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>b281a7c6-4df8-46d6-8617-f061c76a520e</id>
+      <masked>false</masked>
+      <name>input_phone</name>
+   </variable>
+   <variable>
+      <defaultValue>'CA'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>3cf56e08-555e-4643-80c0-6c624ef674c7</id>
+      <masked>false</masked>
+      <name>input_state</name>
+   </variable>
+   <variable>
+      <defaultValue>'95014'</defaultValue>
+      <description>Step 8: Recorded actions: click button Proceed To Checkout; click button Complete Order - (Input data variable)</description>
+      <id>a59f3a36-8f43-496c-8b29-91fdf0bcc9cd</id>
+      <masked>false</masked>
+      <name>input_zipCode</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ultramarine'</defaultValue>
+      <description>Step 2: Click on label dynamicObject (ultramarine) - (Dynamic locator variable)</description>
+      <id>f7bde7e0-2511-4135-b8cb-665c43e87b51</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'256 GB'</defaultValue>
+      <description>Step 3: Click on label dynamicObject (256Gb) - (Dynamic locator variable)</description>
+      <id>0816fd0f-827a-430e-8732-53bca647a833</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52208-case-756&quot;]'</defaultValue>
+      <description>Step 2: Click on label dynamicObject (ultramarine) - (Dynamic locator variable)</description>
+      <id>2e6ef369-e77e-4f4c-b787-f332c1838e12</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52209-case-762&quot;]'</defaultValue>
+      <description>Step 3: Click on label dynamicObject (256Gb) - (Dynamic locator variable)</description>
+      <id>b21bed97-1d3c-4ef9-93e9-0e671b051935</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'apple-iphone-16'</defaultValue>
+      <description>Step 1: Navigate to https://cellphoneshop-truetest-auto-staging.netlify.app/product/apple-iphone-16 - (Dynamic URL variable)</description>
+      <id>59c24659-f1ac-4653-9b4b-24909c48e4b5</id>
+      <masked>false</masked>
+      <name>product_id</name>
+   </variable>
+</TestCaseEntity>
