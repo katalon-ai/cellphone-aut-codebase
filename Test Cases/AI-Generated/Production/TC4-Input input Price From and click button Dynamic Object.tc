@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Recorded actions: input input Price From; click button Dynamic Object</description>
+   <name>TC4-Input input Price From and click button Dynamic Object</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>7dcceea7-c81b-4b7b-9f93-aaa402f13ba4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>06e20a21-f03b-4530-86f5-9abd1f39c343</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d2a070ca-d494-4afb-8c2e-b1b25774fd45</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0737e16e-1f8e-4398-9cff-76670f3d3a6d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0cc6bf9d-fe72-47c9-89c4-5b44a557d2b4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a81cea5b-2bfc-45d4-b53a-9913e613c70f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1c9333cf-fd84-41e2-bf29-af40572526b7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a3f5985c-59c6-4af4-a2b4-f2b9b0ecd150</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2828f21c-2ede-4533-b78d-b81eeef54e4f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>af43b4a7-b3d8-45a5-b4b9-780738227034</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>aec12a0a-0406-48a0-bcd8-4f9964752092</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>001c5907-1ca5-4c4b-ac9c-9382847fb382</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f68823a8-8f66-4baa-88ef-7d0d9600a0ff</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c9413fc4-a6d0-488d-b3db-9eb00162b2cb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7f559dc5-c10e-4f84-951f-796ef0a1784c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9b540fe2-e39c-4108-9f33-c877beab04c2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0e8ba55f-dc8e-4c6c-8386-e875e25a0a47</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c1ca6ca6-8b8a-44e8-ab3e-a81dd0845a51</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>49e3c85f-ab8e-4798-8daa-23638860caba</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2a62e5ec-d23f-4b92-a6f7-ddac056f062a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>723013c6-507a-44e9-bd3d-51b9f66afb96</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cec67ace-214a-4cd5-a36c-ad35cdbf391b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 9: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>d2a070ca-d494-4afb-8c2e-b1b25774fd45</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 10: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '/category/phone-apple' - (Dynamic locator variable)</description>
+      <id>0737e16e-1f8e-4398-9cff-76670f3d3a6d</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 18: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>0cc6bf9d-fe72-47c9-89c4-5b44a557d2b4</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 19: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>a81cea5b-2bfc-45d4-b53a-9913e613c70f</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 9: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>1c9333cf-fd84-41e2-bf29-af40572526b7</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 10: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '/category/phone-apple' - (Dynamic locator variable)</description>
+      <id>a3f5985c-59c6-4af4-a2b4-f2b9b0ecd150</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 18: Click on button dynamicObject (increaseQuantity) - (Dynamic locator variable)</description>
+      <id>2828f21c-2ede-4533-b78d-b81eeef54e4f</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 19: Click on button dynamicObject (decreaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>af43b4a7-b3d8-45a5-b4b9-780738227034</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description>Step 2: Enter input value in input priceFrom - (Input data variable)</description>
+      <id>aec12a0a-0406-48a0-bcd8-4f9964752092</id>
+      <masked>false</masked>
+      <name>input_priceFrom</name>
+   </variable>
+   <variable>
+      <defaultValue>'0'</defaultValue>
+      <description>Step 11: Enter input value in input priceFrom - (Input data variable)</description>
+      <id>001c5907-1ca5-4c4b-ac9c-9382847fb382</id>
+      <masked>false</masked>
+      <name>input_priceFrom_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'1600'</defaultValue>
+      <description>Step 3: Enter input value in input priceTo - (Input data variable)</description>
+      <id>f68823a8-8f66-4baa-88ef-7d0d9600a0ff</id>
+      <masked>false</masked>
+      <name>input_priceTo</name>
+   </variable>
+   <variable>
+      <defaultValue>'1600'</defaultValue>
+      <description>Step 12: Enter input value in input priceTo - (Input data variable)</description>
+      <id>c9413fc4-a6d0-488d-b3db-9eb00162b2cb</id>
+      <masked>false</masked>
+      <name>input_priceTo_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'512 GB'</defaultValue>
+      <description>Step 7: Click on label dynamicObject (512Gb) - (Dynamic locator variable)</description>
+      <id>7f559dc5-c10e-4f84-951f-796ef0a1784c</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Lavender'</defaultValue>
+      <description>Step 8: Click on label dynamicObject (lavender) - (Dynamic locator variable)</description>
+      <id>9b540fe2-e39c-4108-9f33-c877beab04c2</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'White'</defaultValue>
+      <description>Step 16: Click on label dynamicObject (white) - (Dynamic locator variable)</description>
+      <id>0e8ba55f-dc8e-4c6c-8386-e875e25a0a47</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'128 GB'</defaultValue>
+      <description>Step 17: Click on label dynamicObject (128Gb) - (Dynamic locator variable)</description>
+      <id>c1ca6ca6-8b8a-44e8-ab3e-a81dd0845a51</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52194-case-714&quot;]'</defaultValue>
+      <description>Step 7: Click on label dynamicObject (512Gb) - (Dynamic locator variable)</description>
+      <id>49e3c85f-ab8e-4798-8daa-23638860caba</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52195-case-719&quot;]'</defaultValue>
+      <description>Step 8: Click on label dynamicObject (lavender) - (Dynamic locator variable)</description>
+      <id>2a62e5ec-d23f-4b92-a6f7-ddac056f062a</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52208-case-759&quot;]'</defaultValue>
+      <description>Step 16: Click on label dynamicObject (white) - (Dynamic locator variable)</description>
+      <id>723013c6-507a-44e9-bd3d-51b9f66afb96</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52209-case-761&quot;]'</defaultValue>
+      <description>Step 17: Click on label dynamicObject (128Gb) - (Dynamic locator variable)</description>
+      <id>cec67ace-214a-4cd5-a36c-ad35cdbf391b</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_3</name>
+   </variable>
+</TestCaseEntity>
