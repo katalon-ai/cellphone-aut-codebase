@@ -1,0 +1,53 @@
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import internal.GlobalVariable
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import truetest.Production.custom.TrueTestScripts
+
+
+'Initialize test session: Open browser and set view port'
+
+@com.kms.katalon.core.annotation.SetUp
+def setup() {
+	WebUI.openBrowser('')
+	WebUI.setViewPortSize(1280, 720)
+	//WebUI.maximizeWindow()
+}
+
+"Step 1: Navigate to https://cellphoneshop-truetest-auto.netlify.app/category/phone-apple"
+
+TrueTestScripts.navigate("/category/phone-apple")
+
+"Step 2: Enter input value in input priceFrom"
+
+TrueTestScripts.setText(findTestObject('AI-Generated/Production/Page_category_phone_apple/input_priceFrom'), input_priceFrom)
+
+"Step 3: Enter input value in input priceTo"
+
+TrueTestScripts.setText(findTestObject('AI-Generated/Production/Page_category_phone_apple/input_priceTo'), input_priceTo)
+
+"Step 4: Click on input inStock"
+
+TrueTestScripts.click(findTestObject('AI-Generated/Production/Page_category_phone_apple/input_inStock'))
+
+"Step 5: Click on button search"
+
+TrueTestScripts.click(findTestObject('AI-Generated/Production/Page_category_phone_apple/button_search'))
+
+"Step 6: Click on link byPrice"
+
+TrueTestScripts.click(findTestObject('AI-Generated/Production/Page_category_phone_apple/link_byPrice'))
+
+"Step 7: Click on button clear -> Navigate to page ''"
+
+TrueTestScripts.click(findTestObject('AI-Generated/Production/Page_category_phone_apple/button_clear'))
+
+"Step 8: Take full page screenshot as checkpoint"
+
+WebUI.takeFullPageScreenshotAsCheckpoint('TC2-Input input Price From and click button Clear_visual_checkpoint')
+
+'Terminate test session: Close browser'
+
+@com.kms.katalon.core.annotation.TearDown
+def teardown() {
+	WebUI.closeBrowser()
+}
