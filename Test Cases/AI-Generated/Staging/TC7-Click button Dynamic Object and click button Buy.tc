@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Recorded actions: click button Dynamic Object; click button Buy</description>
+   <name>TC7-Click button Dynamic Object and click button Buy</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>ce944d1e-f4c6-4aef-8207-5e6413255455</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25367fa4-1d7b-41a9-9399-107ec68009ee</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4e1d438-1c1e-4984-bd86-26a09342b679</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f9d26813-22d6-4409-9b23-3ec780d05b07</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7b829cd3-0c18-4e08-bfe8-fdab18f929b8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a160b730-0987-4502-a6bd-06a62055eac7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d9192686-484d-46bf-b5fb-753e6673deec</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ec5046c2-65a9-42fc-9ac2-0ab58db6ca2f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ccf23747-9eba-4679-9612-b80be1acffe3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7dd863d0-4ae8-4aba-b694-a8fc2c32a365</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b10c67cb-758d-4265-ad37-a7a9a2790ce8</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 2: Click on button dynamicObject (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>e4e1d438-1c1e-4984-bd86-26a09342b679</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'Decreased'</defaultValue>
+      <description>Step 3: Click on button dynamicObject (decreaseQuantity2) - (Dynamic locator variable)</description>
+      <id>f9d26813-22d6-4409-9b23-3ec780d05b07</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>7b829cd3-0c18-4e08-bfe8-fdab18f929b8</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buy'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>a160b730-0987-4502-a6bd-06a62055eac7</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 2: Click on button dynamicObject (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>d9192686-484d-46bf-b5fb-753e6673deec</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-minus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 3: Click on button dynamicObject (decreaseQuantity2) - (Dynamic locator variable)</description>
+      <id>ec5046c2-65a9-42fc-9ac2-0ab58db6ca2f</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity2) - (Dynamic locator variable)</description>
+      <id>ccf23747-9eba-4679-9612-b80be1acffe3</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_2</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;btn\\ btn-action\\ btn-anim\\ btn-lg&quot;]'</defaultValue>
+      <description>Step 5: Click on button buy -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>7dd863d0-4ae8-4aba-b694-a8fc2c32a365</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value_3</name>
+   </variable>
+   <variable>
+      <defaultValue>'iphone-15-clear-case-with-magsafe'</defaultValue>
+      <description>Step 1: Navigate to https://cellphoneshop-truetest-auto-staging.netlify.app/product/iphone-15-clear-case-with-magsafe - (Dynamic URL variable)</description>
+      <id>b10c67cb-758d-4265-ad37-a7a9a2790ce8</id>
+      <masked>false</masked>
+      <name>product_id</name>
+   </variable>
+</TestCaseEntity>
