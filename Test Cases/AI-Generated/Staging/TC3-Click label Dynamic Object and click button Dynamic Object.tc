@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Recorded actions: click label Dynamic Object; click button Dynamic Object</description>
+   <name>TC3-Click label Dynamic Object and click button Dynamic Object</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>integratedValue</key>
+            <value>{&quot;status&quot;: &quot;DRAFT&quot;, &quot;source&quot;: &quot;User Session&quot;}</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <integratedEntity>
+      <productName>TRUETEST</productName>
+      <properties>
+         <entry>
+            <key>flowId</key>
+            <value>5a89e72d-7735-4796-a3e9-4db77601ed0e</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>TRUETEST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2bd88831-5d8f-427f-9194-a45dcf9ba1d1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3e4e700d-78b3-4076-abb0-ff5a9fed40f2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a147df62-c7c3-49c4-abcd-1d11a5495579</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0c6e07e0-83c9-4296-aa85-862d9d027532</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>131b0730-badd-46dd-8617-45574839f3dd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fdfb3002-95d9-464c-b1dd-210c3eaa9144</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c45a2236-ac8e-430f-95f8-1c6a98edfc61</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>786158e4-07fb-430c-9dcf-fb7603a1c24a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Increased'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>3e4e700d-78b3-4076-abb0-ff5a9fed40f2</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_ButtonTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'[class=&quot;svg-inline--fa\\ fa-plus\\ fa-w-14\\ &quot;]'</defaultValue>
+      <description>Step 4: Click on button dynamicObject (increaseQuantity) -> Navigate to page '' - (Dynamic locator variable)</description>
+      <id>a147df62-c7c3-49c4-abcd-1d11a5495579</id>
+      <masked>false</masked>
+      <name>button_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'1TB'</defaultValue>
+      <description>Step 2: Click on label dynamicObject (storageOneTb) - (Dynamic locator variable)</description>
+      <id>0c6e07e0-83c9-4296-aa85-862d9d027532</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Lavender'</defaultValue>
+      <description>Step 3: Click on label dynamicObject (lavender) - (Dynamic locator variable)</description>
+      <id>131b0730-badd-46dd-8617-45574839f3dd</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_LabelInternalText_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52194-case-716&quot;]'</defaultValue>
+      <description>Step 2: Click on label dynamicObject (storageOneTb) - (Dynamic locator variable)</description>
+      <id>fdfb3002-95d9-464c-b1dd-210c3eaa9144</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value</name>
+   </variable>
+   <variable>
+      <defaultValue>'[for=&quot;\\31 52195-case-719&quot;]'</defaultValue>
+      <description>Step 3: Click on label dynamicObject (lavender) - (Dynamic locator variable)</description>
+      <id>c45a2236-ac8e-430f-95f8-1c6a98edfc61</id>
+      <masked>false</masked>
+      <name>label_dynamicObject_css_value_1</name>
+   </variable>
+   <variable>
+      <defaultValue>'samsung-galaxy-s23-ultra'</defaultValue>
+      <description>Step 1: Navigate to https://cellphoneshop-truetest-auto-staging.netlify.app/product/samsung-galaxy-s23-ultra - (Dynamic URL variable)</description>
+      <id>786158e4-07fb-430c-9dcf-fb7603a1c24a</id>
+      <masked>false</masked>
+      <name>product_id</name>
+   </variable>
+</TestCaseEntity>
